@@ -1,0 +1,203 @@
+# Sony FX3 Setup Guide
+
+## Table of Contents
+* [Assumptions](#assumptions)
+* [General Notes](#general-notes-about-the-wonderstick-fx3)
+* [“Jesus Settings” — AKA Double Check These Settings!](#jesus-settings--aka-double-check-these-settings)
+    * [RAW Settings](#raw-settings)
+    * [4K Non-RAW Settings](#4k-non-raw-settings)
+* [Base Settings for RAW or 4K External Output](#base-settings-for-raw-or-4k-external-output)
+    * [RAW External Recording Menu Settings to Check](#raw-external-recording-menu-settings-to-check)
+    * [4K External Recording Menu Settings to Check](#4k-external-recording-menu-settings-to-check)
+
+
+## Assumptions
+* Project frame rate of 23.98
+* Intending to record 4K RAW 16-bit
+    * Alternate settings detailed to record 4K non-RAW 10-bit externally
+
+## General Notes About The Wonderstick FX3
+* Default settings located on a dedicated SD card
+    * 2398_RAW - camera defaults for external 23.98FPS RAW recording
+    * 2398EXT4 - camera defaults for external 4K 23.98FPS non-raw recording
+* The default settings disable all button not the camera except for the front, top and shutter buttons to be used as a record trigger
+* RAW Output is 4K 16-bit
+* 4K Output is 4K 10-bit
+
+
+## “Jesus Settings” — AKA Double Check These Settings!
+### RAW Settings
+<details>
+<summary>
+When recording RAW, the RAW settings output dictates the frame rate that is being transmitted!
+</summary>
+
+* Setup
+    * External Output
+        * HDMI Output Settings
+            * RAW Output Setting
+                * **23.98**
+</details>
+
+### 4K Non-RAW Settings
+<details>
+<summary>
+The same is true for 4K output via HDMI.
+</summary>
+
+* Setup
+    * External Output
+        * HDMI Output Settings
+            * Rec. Media dur HDMI Output
+                * **Off**
+            * 4K Output Set. (HDMI Only)
+                * **23.98p 10-bit**
+            * RAW Output
+                * **Off**
+</details>
+
+## Base Settings for RAW or 4K External Output
+### RAW External Recording Menu Settings to Check
+<details>
+<summary>
+RAW Output Settings List
+</summary>
+
+* Shooting
+    * Image Quality/Record
+        * File Format
+            * **XAVC S-I 4K**
+        * Movie Settings
+            * Rec Frame Rate
+                * **23.98**
+        * Log Shooting Setting
+            * Log Shooting
+                * **Cine EI**
+            * Color Gamut
+                * **S-Gamut3Cine/S-Log3**
+    * Media
+        * Video Recording Media (2nd line)
+            * **Slot 1**
+        * Auto Switch Media
+            * **Off**
+    * File
+        * Write Serial Number
+            * **Off**
+        * File Settings
+            * File Name Format
+                * **Cam ID + Reel#**
+            * Cam ID + Reel# Settings
+                * Camera ID
+                    * _**A**_
+                * Reel Number
+                    * _**001**_
+    * TC/UB
+        * Time Code Run
+            * **Free Run**
+        * Time Code Make
+            * **Preset**
+* Setup
+    * External Output
+        * HDMI Output Settings
+            * Rec. Media dur HDMI Output
+                * **On**
+            * RAW Output
+                * **On**
+            * RAW Output Setting
+                * **23.98**
+            * Time Code Output
+                * **On**
+            * REC Control
+                * **On**
+        * CTRL FOR HDMI
+            * **On**
+</details>
+
+### 4K External Recording Menu Settings to Check
+<details>
+<summary>
+4K Output Settings List
+</summary>
+
+* Shooting
+    * TC/UB
+        * Time Code Run
+            * **Free Run**
+        * Time Code Make
+            * **Preset**
+* Setup
+    * External Output
+        * HDMI Output Settings
+            * Rec. Media dur HDMI Output
+                * **Off**
+            * 4K Output Set. (HDMI Only)
+                * **23.98p 10-bit**
+            * RAW Output
+                * **Off**
+            * RAW Output Setting
+                * **23.98p**
+            * Time Code Output
+                * **On**
+            * REC Control
+                * **On**
+        * CTRL FOR HDMI
+            * **On**
+</details>
+
+## Networking and Camera Control Settings
+You can connect to the Sony FX3 via WiFi for general camera control and settings.
+
+Bluetooth is used only to create and setup a direct WiFi connection.
+
+**Only one device can be connected and controlling the camera at a time!**
+Multiple connections is not supported. Therefore, coordinate who will be responsible for camera control.
+
+With that said, in general it's most convenient to join the camera to a WiFi network.
+This allows for the camera and controlling device to come in and out of a WiFi network as well as simplifies handing off control to someone else as it's a matter of a previous controller disconnecting from the camera.
+
+Regardless, in order to utilize camera control, you'll need to download and install Sony's [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help) app for [iOS](https://itunes.apple.com/us/app/id1643900558?mt=8)/[Android](https://play.google.com/store/apps/details?id=jp.co.sony.playmemoriesmobile.proremote)
+
+### General Network Settings
+To cover the bases, set the following network settings to setup the camera for network connections
+<details>
+<summary>
+Network Settings List
+</summary>
+
+* Network
+    * {Phone} Cnct./PC Remote
+        * PC Remote Function
+            * PC Remote
+                * **On**
+    * Wi-Fi
+        * Wi-Fi Connect
+            * **On**
+        * Access Point Set.
+            * **Browse for your desired network**
+        * Wi-Fi Frequency Band
+            * **5GHz**
+    * Bluetooth
+        * Bluetooth Function
+            * **On**
+        * Access Point Set.
+            * **Browse for your desired network**
+    * Network Option
+        * Airplane Mode
+            * **Off**
+        * Access Authen. Settings
+            * **On**
+        * Access Authen. Info
+            * User
+            * Pass
+</details>
+
+The two methods to connect wirelessly for camera control in order of preference are:
+##### WiFi Network
+1. Install Sony's [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help) app for [iOS](https://itunes.apple.com/us/app/id1643900558?mt=8)/[Android](https://play.google.com/store/apps/details?id=jp.co.sony.playmemoriesmobile.proremote)
+2. 
+
+##### WiFi Direct Connection via Bluetooth Setup
+1. Install Sony's [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help) app for [iOS](https://itunes.apple.com/us/app/id1643900558?mt=8)/[Android](https://play.google.com/store/apps/details?id=jp.co.sony.playmemoriesmobile.proremote)
+2. 
+
+Sony has their [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help) app for [iOS](https://itunes.apple.com/us/app/id1643900558?mt=8)/[Android](https://play.google.com/store/apps/details?id=jp.co.sony.playmemoriesmobile.proremote)
