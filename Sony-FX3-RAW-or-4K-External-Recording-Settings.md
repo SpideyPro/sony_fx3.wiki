@@ -30,6 +30,7 @@
 
 ## “Jesus Settings” — AKA Double Check These Settings!
 ### RAW Settings
+
 <details>
 <summary>
 When recording RAW, the RAW settings output dictates the frame rate that is being transmitted!
@@ -40,8 +41,13 @@ When recording RAW, the RAW settings output dictates the frame rate that is bein
         * HDMI Output Settings
             * RAW Output Setting
                 * **23.98**
+<details>
+<summary>
+Screenshot Sony FX3 4K Output Setting HDMI Only]
+</summary>
 
-![SonyFX3_RAW_Output](images/SonyFX3_RAW_Output.jpeg)
+![Sony FX3 RAW Output Setting](https://github.com/SpideyPro/sony_fx3/blob/0b0fff40757aac110ee440944ab849ebb15cee6a/images/SonyFX3_RAW_Output_Setting.jpeg)
+</details>
 </details>
 
 ### 4K Non-RAW Settings
@@ -59,6 +65,13 @@ The same is true for 4K output via HDMI.
                 * **23.98p 10-bit**
             * RAW Output
                 * **Off**
+<details>
+<summary>
+Screenshot Sony FX3 4K Output Setting HDMI Only]
+</summary>
+
+![Sony FX3 4K Output Setting HDMI Only](https://github.com/SpideyPro/sony_fx3/blob/28f8fd22e3bb8e3a50af71690ffe46acbecda256/images/SonyFX3_4K_Output_Set_HDMI_Only.jpeg)
+</details>
 </details>
 
 ## Base Settings for RAW or 4K External Output
