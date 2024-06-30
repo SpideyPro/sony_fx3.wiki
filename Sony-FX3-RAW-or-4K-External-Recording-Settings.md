@@ -237,3 +237,47 @@ WiFi Direct Connection via Bluetooth Setup
    - Once the camera is discovered, select **Connect**
      - Enter the username and password per the **Access Authen. Info** settings on the camera
 </details>
+
+### Atomos Settings
+The following settings will get your Atomos recorder setup for recording and triggering with the camera.
+
+These settings are specific to the Sony FX3. They can be used as a guide for other cameras.
+
+#### General Settings
+* Input
+    * Source
+        * Input
+            * HDMI
+    * Trigger
+        * Source
+            * HDMI
+    * Camera Ourput
+        * Log/HDR
+            * Enabled
+        * Camera
+            * Sony
+        * Gamma
+            * S-Log3
+        * Gamut
+            * S-Gamt3.Cine
+* Output
+    * Video Out
+        * SDI 3G Type
+            * Auto
+    * Output Options
+        * 4K To 2K Output
+            * On
+        * DCI Crop
+            * Off
+        * HDMI Timecode
+            * Enabled
+        * SDI Compatibility Mode
+            * Enabled
+* Record
+    * Record Format
+        * 4.2Kp23.98
+    * Codec
+        * Codec Format
+            * ProRes RAW
+        * Compression
+            * ProRes RAW HQ
