@@ -9,6 +9,9 @@
 * [Base Settings for RAW or 4K External Output](#base-settings-for-raw-or-4k-external-output)
     * [RAW External Recording Menu Settings to Check](#raw-external-recording-menu-settings-to-check)
     * [4K External Recording Menu Settings to Check](#4k-external-recording-menu-settings-to-check)
+* [Networking and Camera Control Settings](#networking-and-camera-control-settings)
+    * [General Network Settings](#general-network-settings)
+    * [Connecting To The Camera](#connecting-to-the-camera)
 
 
 ## Assumptions
@@ -191,13 +194,31 @@ Network Settings List
             * Pass
 </details>
 
+Setting up and notating the **Access Authen. Settings** will allow connections to the camera without having to approve a connection on the camera.
+
+### Connecting To The Camera
 The two methods to connect wirelessly for camera control in order of preference are:
-##### WiFi Network
-1. Install Sony's [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help) app for [iOS](https://itunes.apple.com/us/app/id1643900558?mt=8)/[Android](https://play.google.com/store/apps/details?id=jp.co.sony.playmemoriesmobile.proremote)
-2. 
+<details>
+<summary>
+WiFi Network
+</summary>
 
-##### WiFi Direct Connection via Bluetooth Setup
 1. Install Sony's [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help) app for [iOS](https://itunes.apple.com/us/app/id1643900558?mt=8)/[Android](https://play.google.com/store/apps/details?id=jp.co.sony.playmemoriesmobile.proremote)
-2. 
+2. Open [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help)
+   - Select **Bluetooth pairing (Wi-Fi)** as the connection method
+   - Once the camera is discovered, select **Connect**
+     - On the camera, select to allow the connection
+</details>
 
-Sony has their [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help) app for [iOS](https://itunes.apple.com/us/app/id1643900558?mt=8)/[Android](https://play.google.com/store/apps/details?id=jp.co.sony.playmemoriesmobile.proremote)
+<details>
+<summary>
+WiFi Direct Connection via Bluetooth Setup
+</summary>
+
+1. Install Sony's [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help) app for [iOS](https://itunes.apple.com/us/app/id1643900558?mt=8)/[Android](https://play.google.com/store/apps/details?id=jp.co.sony.playmemoriesmobile.proremote)
+2. Set the WiFi network the camera should connect to
+3. Upon successful connection, setup [Monitor & Control](https://creatorscloud.sony.net/catalog/en-us/monitorcontrol/index.html?s_tc_caqr=from_web_help)
+   - Select **Wi-FI** as the connection method
+   - Once the camera is discovered, select **Connect**
+     - Enter the username and password per the **Access Authen. Info** settings on the camera
+</details>
