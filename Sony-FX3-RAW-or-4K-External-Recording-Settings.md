@@ -40,6 +40,8 @@ When recording RAW, the RAW settings output dictates the frame rate that is bein
         * HDMI Output Settings
             * RAW Output Setting
                 * **23.98**
+
+![SonyFX3_RAW_Output](images/SonyFX3_RAW_Output.jpeg)
 </details>
 
 ### 4K Non-RAW Settings
