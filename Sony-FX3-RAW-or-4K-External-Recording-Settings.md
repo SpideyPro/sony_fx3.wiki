@@ -92,7 +92,7 @@ RAW Output Settings List
             * Log Shooting
                 * **Cine EI**
             * Color Gamut
-                * **S-Gamut3Cine/S-Log3**
+                * **S-Gamut3.Cine/S-Log3**
     * Media
         * Video Recording Media (2nd line)
             * **Slot 1**
