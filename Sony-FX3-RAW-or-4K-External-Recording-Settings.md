@@ -75,6 +75,41 @@ Screenshot Sony FX3 4K Output Setting HDMI Only]
 </details>
 </details>
 
+### Changing “Usual” Settings
+To change normal settings (shutter, white balance), press the MENU button on the back of the camera, go to MAIN1 and MAIN2 for access to “normal” settings.
+
+In MY MENU, you’ll find menus with shortcuts to some other settings.
+The MY MENUs are structured as:
+
+| Menu | Function | Description |
+| --- | --- | --- | 
+| My Menu 1 | Format | Format media
+| | Recover Image DB | Recover the image database if needed
+| My Menu 2 | HDMI Output Settings | Opens HDMI output settings
+| | S&Q Settings | Off speed settings (base rate and sensor rate)
+| | Select LUT | Select a LUT for display
+| | Manage LUTs | Import LUTs
+| | Pixel Mapping | Dead pixel mapping
+| | Sensor Cleaning | Clean the sensor
+| My Menu 3 | File/Folder Settings | Folder naming settings
+| | File Settings | File naming settings
+| | Time Code Format | 
+| | Time Code Preset | Set the timecode time
+| | Time Code Run | Free or Rec Run
+| | Time Code Make | Preset or Regen
+| My Menu 4 | Save/Load Settings | Save/Load settings from card
+| My Menu 5 | Marker Display | Display markers
+| | Aspect Marker | Aspect ratio
+| | Center Marker | Center mark
+| | Safety Zone | Safety
+| My Menu 6 | Wi-Fi Connect | Enable/disable Wi-Fi
+| | PC Remote Function | 
+| | Access Point Set. | Select
+| | Access Authen. Info | User/Pass to connect to camera
+| | Bluetooth Function | Enable/disable bluetooth
+| | Bluetooth Rmt Ctrl | Enable/disable bluetooth remote control
+
+
 ## Base Settings for RAW or 4K External Output
 ### RAW External Recording Menu Settings to Check
 <details>
