@@ -27,6 +27,7 @@
     * 2398EXT4 - camera defaults for external 4K 23.98FPS non-raw recording
 * The default settings disable all button not the camera except for the front, top and shutter buttons to be used as a record trigger
 * RAW Output is 4K 16-bit
+    * ProRes RAW compresses to 12-bit
 * 4K Output is 4K 10-bit
 
 
