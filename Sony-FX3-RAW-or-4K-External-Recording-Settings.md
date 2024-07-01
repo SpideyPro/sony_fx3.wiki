@@ -6,6 +6,7 @@
 * [“Jesus Settings” — AKA Double Check These Settings!](#jesus-settings--aka-double-check-these-settings)
     * [RAW Settings](#raw-settings)
     * [4K Non-RAW Settings](#4k-non-raw-settings)
+* [Changing “Usual” Settings](#changing-Usual-settings)
 * [Base Settings for RAW or 4K External Output](#base-settings-for-raw-or-4k-external-output)
     * [RAW External Recording Menu Settings to Check](#raw-external-recording-menu-settings-to-check)
     * [4K External Recording Menu Settings to Check](#4k-external-recording-menu-settings-to-check)
@@ -77,6 +78,22 @@ Screenshot Sony FX3 4K Output Setting HDMI Only]
 
 ### Changing “Usual” Settings
 To change normal settings (shutter, white balance), press the MENU button on the back of the camera, go to MAIN1 and MAIN2 for access to “normal” settings.
+
+<details>
+<summary>
+Main 1 Menu
+</summary>
+
+![Sony FX3 Main 1 Menu](https://github.com/SpideyPro/sony_fx3/blob/718d257a398dfb9128c247c26ca7ae450f0ad0a5/images/SonyFX3_Main1.jpeg)
+</details>
+
+<details>
+<summary>
+Main 2 Menu
+</summary>
+
+![Sony FX3 Main 2 Menu](https://github.com/SpideyPro/sony_fx3/blob/718d257a398dfb9128c247c26ca7ae450f0ad0a5/images/SonyFX3_Main2.jpeg)
+</details>
 
 In MY MENU, you’ll find menus with shortcuts to some other settings.
 The MY MENUs are structured as:
