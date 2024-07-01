@@ -12,6 +12,7 @@
 * [Networking and Camera Control Settings](#networking-and-camera-control-settings)
     * [General Network Settings](#general-network-settings)
     * [Connecting To The Camera](#connecting-to-the-camera)
+* [Atomos Settings](#atomos-settings)
 
 
 ## Assumptions
@@ -43,7 +44,7 @@ When recording RAW, the RAW settings output dictates the frame rate that is bein
                 * **23.98**
 <details>
 <summary>
-Screenshot Sony FX3 4K Output Setting HDMI Only]
+Screenshot Sony FX3 4K Output Setting HDMI Only
 </summary>
 
 ![Sony FX3 RAW Output Setting](https://github.com/SpideyPro/sony_fx3/blob/0b0fff40757aac110ee440944ab849ebb15cee6a/images/SonyFX3_RAW_Output_Setting.jpeg)
@@ -243,7 +244,20 @@ The following settings will get your Atomos recorder setup for recording and tri
 
 These settings are specific to the Sony FX3. They can be used as a guide for other cameras.
 
-#### General Settings
+The Atomos unfortunately won’t match the clip name to the camera.
+
+However, you can set  the File settings such that you have placeholders you can use to rename files before downloading.
+I’d suggest using the following;
+* Unit name = camera designator
+* Scene = reel number
+
+The base Atomos settings set you up for RAW recording. If you feed a 4K non-RAW signal to the Atomos, you’ll only need to change the recording codec.
+
+<details>
+<summary>
+Base Atomos Settings
+</summary>
+
 * Input
     * Source
         * Input
@@ -260,6 +274,14 @@ These settings are specific to the Sony FX3. They can be used as a guide for oth
             * S-Log3
         * Gamut
             * S-Gamt3.Cine
+<details>
+<summary>
+Screenshot Atomos Input Settings
+</summary>
+
+![Atomos Input Settings](https://github.com/SpideyPro/sony_fx3/blob/66f1c493ad31199e30523bc03db29ffec660bffc/images/Atomos_Settings_Input.jpeg)
+</details>
+
 * Output
     * Video Out
         * SDI 3G Type
@@ -269,10 +291,16 @@ These settings are specific to the Sony FX3. They can be used as a guide for oth
             * On
         * DCI Crop
             * Off
-        * HDMI Timecode
-            * Enabled
         * SDI Compatibility Mode
             * Enabled
+<details>
+<summary>
+Screenshot Atomos Output Settings
+</summary>
+
+![Atomos Output Settings](https://github.com/SpideyPro/sony_fx3/blob/66f1c493ad31199e30523bc03db29ffec660bffc/images/Atomos_Settings_Output.jpeg)
+</details>
+
 * Record
     * Record Format
         * 4.2Kp23.98
@@ -281,3 +309,38 @@ These settings are specific to the Sony FX3. They can be used as a guide for oth
             * ProRes RAW
         * Compression
             * ProRes RAW HQ
+<details>
+<summary>
+Screenshot Atomos Record Settings
+</summary>
+
+![Atomos Output Settings](https://github.com/SpideyPro/sony_fx3/blob/66f1c493ad31199e30523bc03db29ffec660bffc/images/Atomos_Settings_Record.jpeg)
+</details>
+
+* Timecode
+    * Source
+        * HDMI
+<details>
+<summary>
+Screenshot Atomos Record Settings
+</summary>
+
+![Atomos Timecode Settings](https://github.com/SpideyPro/sony_fx3/blob/66f1c493ad31199e30523bc03db29ffec660bffc/images/Atomos_Settings_Timecode.jpeg)
+</details>
+
+* File
+    * Format
+        * Scene/Shot/Take
+    * Unit Name
+        * {Set to camera designator}
+    * Scene
+        * {Match to roll number}
+<details>
+<summary>
+Screenshot Atomos File Settings
+</summary>
+
+![Atomos File Settings](https://github.com/SpideyPro/sony_fx3/blob/66f1c493ad31199e30523bc03db29ffec660bffc/images/Atomos_Settings_File.jpeg)
+</details>
+
+</details>
