@@ -21,7 +21,7 @@
 * Intending to record 4K RAW 16-bit
     * Alternate settings detailed to record 4K non-RAW 10-bit externally
 
-## General Notes About The Wonderstick FX3
+## General Notes About The FX3
 * Default settings located on a dedicated SD card
     * 2398_RAW - camera defaults for external 23.98FPS RAW recording
     * 2398EXT4 - camera defaults for external 4K 23.98FPS non-raw recording
